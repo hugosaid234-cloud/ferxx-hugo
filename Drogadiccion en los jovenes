@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Drogadicción en Jóvenes por Fernando y Hugo</title>
+</head>
+<body>
+
+    <h1>Drogadicción en Jóvenes</h1>
+
+    <h2>¿Qué es la drogadicción?</h2>
+    <p>
+        La drogadicción es una enfermedad que ocurre cuando una persona se vuelve dependiente de las drogas y siente la necesidad de consumirlas.
+    </p>
+
+    <h2>Causas</h2>
+    <ul>
+        <li>Presión de amigos.</li>
+        <li>Problemas familiares.</li>
+        <li>Curiosidad.</li>
+        <li>Estrés o tristeza.</li>
+    </ul>
+
+    <h2>Consecuencias</h2>
+    <ul>
+        <li>Problemas de salud.</li>
+        <li>Bajo rendimiento escolar.</li>
+        <li>Conflictos familiares.</li>
+        <li>Adicción.</li>
+    </ul>
+
+    <h2>Prevención</h2>
+    <p>
+        Informarse sobre los riesgos, elegir amistades positivas y buscar ayuda cuando sea necesario puede prevenir el consumo de drogas.
+    </p>
+
+</body>
+</html>
